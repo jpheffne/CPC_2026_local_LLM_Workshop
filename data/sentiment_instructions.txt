@@ -1,0 +1,1 @@
+The following text is a response to a prompt. Please provide an integer sentiment rating between 0 (very negative) and 10 (very positive) for the following text. Do not respond with anything besides an integer.
