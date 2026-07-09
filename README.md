@@ -25,3 +25,6 @@ Contains processed data used in the analysis.
 
 ### `graphs/`
 Contains graphs from `amazon_review_analysis.Rmd` but I would encourage you to make your own to add :)
+
+### `study_docs/`
+Contains `download_instructions_workshop.doc` for downloading the necessary programs. 
